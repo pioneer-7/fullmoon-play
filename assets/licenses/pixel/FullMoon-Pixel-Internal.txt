@@ -1,0 +1,13 @@
+Full Moon internal pixel artwork — 2026-11-27
+
+Original work authored as integer-coordinate drawing code by Codex for Full Moon:
+- Laptop and headphones PNG product artwork.
+- Server rack silhouettes/status indicators in the data-center interior.
+- Roads, floor/cable lines, grounds, shadows, roof equipment and warm light pixels
+  added to the composed Kenney scenes and cards.
+
+No downloaded reference image, existing game character, image-generation model,
+logo, or real manufacturer mark was used for these additions. External tiles
+remain subject to their source CC0 terms; the internal additions are project work.
+No public/open-source license is granted to Full Moon's own artwork by this file.
+The image-generator scripts document exactly which source files were included.

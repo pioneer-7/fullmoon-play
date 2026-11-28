@@ -1,0 +1,66 @@
+{
+  "title": "Full Moon — Modern Pixel Life RPG asset credits",
+  "reviewedAt": "2026-11-27",
+  "entries": [
+    {
+      "id": "pixel-art",
+      "title": "Pixel Art · 도트 주민 초상화",
+      "creator": "DiceBear",
+      "sourceUrl": "https://www.figma.com/community/file/1198754108850888330",
+      "libraryUrl": "https://www.dicebear.com/styles/pixel-art/",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseFile": "./assets/licenses/CC0-1.0.txt",
+      "notice": "고정 시드·옵션으로 로컬 생성한 반신 초상화입니다. 기존 캐릭터 ID를 유지하며 이름을 외부로 보내지 않습니다."
+    },
+    {
+      "id": "kenney-city",
+      "title": "Tiny City · 1.0",
+      "creator": "Kenney",
+      "sourceUrl": "https://kenney.nl/assets/tiny-city",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseFile": "./assets/licenses/pixel/Kenney-Tiny-City-1.0.txt",
+      "notice": "네이티브 픽셀 타일을 선택·배치하고 무손실 PNG로 저장했습니다."
+    },
+    {
+      "id": "kenney-town",
+      "title": "Tiny Town · 1.1",
+      "creator": "Kenney",
+      "sourceUrl": "https://kenney.nl/assets/tiny-town",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseFile": "./assets/licenses/pixel/Kenney-Tiny-Town-1.1.txt",
+      "notice": "네이티브 픽셀 타일을 선택·배치하고 무손실 PNG로 저장했습니다."
+    },
+    {
+      "id": "kenney-factory",
+      "title": "Tiny Factory · 1.0",
+      "creator": "Kenney",
+      "sourceUrl": "https://kenney.nl/assets/tiny-factory",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseFile": "./assets/licenses/pixel/Kenney-Tiny-Factory-1.0.txt",
+      "notice": "네이티브 픽셀 타일을 선택·배치하고 무손실 PNG로 저장했습니다."
+    },
+    {
+      "id": "kenney-vehicles",
+      "title": "Pixel Car Pack · 2019-05-19",
+      "creator": "Kenney",
+      "sourceUrl": "https://opengameart.org/content/pixel-vehicle-pack",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseFile": "./assets/licenses/pixel/Kenney-Pixel-Car-Pack-2019.txt",
+      "notice": "측면 차량을 상품 카드에서만 사용합니다. 전기차는 게임 내 가상 역할이며 원본의 차량 사양을 뜻하지 않습니다."
+    },
+    {
+      "id": "internal",
+      "title": "장비·서버 랙·장면 구성",
+      "creator": "Full Moon / Codex",
+      "license": "Internal original; no public license granted",
+      "licenseFile": "./assets/licenses/pixel/FullMoon-Pixel-Internal.txt",
+      "notice": "노트북·헤드폰·서버 랙·바닥과 조명은 내부 작성 픽셀 그래픽입니다. Tiny Factory에 데이터센터 전용 랙이 포함되어 있다는 의미가 아닙니다."
+    }
+  ],
+  "disclaimer": "제작자의 후원·보증을 의미하지 않습니다. 외부 CC0 라이선스는 Full Moon 자체 코드·내부 그래픽의 공개 라이선스가 아닙니다. 이전 아트의 출처·파일은 저장소 assets/legacy에 보존됩니다."
+}

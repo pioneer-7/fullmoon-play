@@ -1,0 +1,51 @@
+/* Shared by the playable interface and its artboard. */
+:root {
+  color-scheme: light;
+  --bg: #ffffff;
+  --panel: #ffffff;
+  --panel2: #f3f6f4;
+  --rail: #f6f8f6;
+  --line: #cdd8d2;
+  --control-line: #778b80;
+  --ink: #1a3027;
+  --muted: #4d6156;
+  --mint: #1b6045;
+  --mint-hover: #124b34;
+  --on-mint: #ffffff;
+  --tint: #e8f3eb;
+  --tint-edge: #72947e;
+  --track: #d8e3dc;
+  --gold: #805719;
+  --peach: #983f32;
+  --blue: #376483;
+  --scene-wash: #e6f1e8;
+  --chrome: #fffffffa;
+  --moon: #f0d391;
+  --moon-edge: #b48e45;
+  color: var(--ink);
+  background-color: var(--bg);
+}
+:root[data-theme="night"] {
+  color-scheme: dark;
+  --bg: #0b1922;
+  --panel: #10232c;
+  --panel2: #152b34;
+  --rail: #0b171e;
+  --line: #314954;
+  --control-line: #728a91;
+  --ink: #f1eedf;
+  --muted: #b3c5c9;
+  --mint: #a8e9c8;
+  --mint-hover: #c2f9dc;
+  --on-mint: #102a27;
+  --tint: #203b35;
+  --tint-edge: #6a9280;
+  --track: #304751;
+  --gold: #e9c38c;
+  --peach: #f1b6a2;
+  --blue: #a5c5e3;
+  --scene-wash: #284442;
+  --chrome: #10232cfa;
+  --moon: #eee5c8;
+  --moon-edge: #c6bd9e;
+}
